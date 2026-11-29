@@ -1,6 +1,13 @@
+
 class Device:
 
     def __init__(self, device_id, name):
+        if device_id <= 0:
+            raise ValueError("Invalid device ID")
+
+        if name.strip() == "":
+            raise ValueError("Device name cannot be empty")
+
         self.__device_id = device_id
         self.__name = name
         self.__status = "Working"
@@ -30,6 +37,10 @@ class Computer(Device):
 
     def __init__(self, device_id, name, processor):
         super().__init__(device_id, name)
+
+        if processor.strip() == "":
+            raise ValueError("Processor cannot be empty")
+
         self.__processor = processor
 
     def get_processor(self):
