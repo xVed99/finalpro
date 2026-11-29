@@ -1,0 +1,2 @@
+Computer,3,Computer Lab 1,Needs Attention,Intel i7
+Printer,4,Library Printer,Working,10

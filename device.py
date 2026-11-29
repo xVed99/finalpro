@@ -1,4 +1,3 @@
-
 class Device:
 
     def __init__(self, device_id, name):
@@ -19,33 +18,56 @@ class Device:
         if status == "Working" or status == "Needs Attention":
             self.__status = status
             return True
-        else:
-            return False
+        return False
 
     def display_info(self):
         print("Device ID:", self.__device_id)
         print("Name:", self.__name)
         print("Status:", self.__status)
 
+
 class Computer(Device):
 
     def __init__(self, device_id, name, processor):
         super().__init__(device_id, name)
-        self.processor = processor
+        self.__processor = processor
+
+    def get_processor(self):
+        return self.__processor
+
+    def set_processor(self, processor):
+        if processor.strip() != "":
+            self.__processor = processor
+            return True
+        return False
 
     def display_info(self):
         super().display_info()
-        print("Processor:", self.processor)
+        print("Processor:", self.__processor)
+
 
 class Printer(Device):
 
     def __init__(self, device_id, name, toner):
         super().__init__(device_id, name)
-        self.toner = toner
+
+        if toner < 0 or toner > 100:
+            raise ValueError("Invalid toner level")
+
+        self.__toner = toner
+
+    def get_toner(self):
+        return self.__toner
+
+    def set_toner(self, toner):
+        if 0 <= toner <= 100:
+            self.__toner = toner
+            return True
+        return False
 
     def display_info(self):
         super().display_info()
-        print("Toner:", self.toner)
+        print("Toner:", self.__toner)
 
-        if self.toner < 20:
+        if self.__toner < 20:
             print("Warning: Low toner!")
