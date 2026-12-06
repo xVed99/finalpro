@@ -8,7 +8,7 @@ The application manages computers and printers. It allows users to add devices, 
 
 ## 2. Selected Project
 
-Option A - Campus Device Monitor.
+Campus Device Monitor.
 
 ## 3. Programming Language
 
