@@ -1,42 +1,53 @@
-# Campus Device Monitor
+# CAMPUS DEVICE MONITOR
 
-## Project Description
-The Campus Device Monitor is a Python program designed to manage computer and printer devices on a campus.
+## 1. Project Overview
 
-It allows users to add, view, search for and update devices. Device information is saved in a CSV text file so that it can be loaded again when the program starts.
+Campus Device Monitor is a Python application designed to manage devices used within a campus environment.
 
-## Features
+The application manages computers and printers. It allows users to add devices, view all devices, search for devices and update their status.
+
+## 2. Selected Project
+
+Option A - Campus Device Monitor.
+
+## 3. Programming Language
+
+Python 3.
+
+## 4. Project Structure
+
+- main.py: Runs the main application and displays the menu.
+- device.py: Contains the parent and child device classes.
+- manager.py: Handles device management operations.
+- devices.txt: Stores device information.
+- TEST_PLAN.md: Contains the testing plan.
+- class_diagram.md: Shows the class structure.
+
+## 5. Main Features
+
 - Add computers and printers.
-- View all registered devices.
-- Search for a device using its ID.
+- View registered devices.
+- Search using device ID.
 - Update device status.
-- Save device information to a file.
-- Load previously saved devices.
-- Handle invalid user input.
+- Save device information.
+- Load saved information when the program starts.
+- Handle invalid input.
 
-## Object-Oriented Programming
-The project uses a parent class called `Device` and two child classes called `Computer` and `Printer`.
+## 6. How to Run
 
-It demonstrates:
-- Inheritance
-- Encapsulation
-- Polymorphism
-
-## Project Files
-- `main.py` – Runs the menu and handles user input.
-- `device.py` – Contains the device classes.
-- `manager.py` – Contains functions for managing and saving devices.
-- `devices.txt` – Stores device information.
-- `README.md` – Project documentation.
-
-## How to Run
 1. Install Python 3.
-2. Open the project folder in Terminal.
-3. Run the following command:
+2. Open Terminal.
+3. Navigate to the project folder.
+4. Run:
 
-```bash
 python3 main.py
-```
 
-## Author
-Student project for UFP0007 – Fundamentals of Computing and Software Development.
+## 7. Data Storage
+
+The application uses devices.txt to store device information.
+
+Saved information is loaded when the application starts and saved when the user exits.
+
+## 8. Author
+
+Ramdhonee Vedanand Sharma

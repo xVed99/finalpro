@@ -1,26 +1,43 @@
-# Campus Device Monitor – Test Plan
+# CAMPUS DEVICE MONITOR - TEST PLAN
 
-## Testing Objectives
-The purpose of testing is to check that the Campus Device Monitor works correctly, accepts valid information, rejects invalid information and saves device records successfully.
+## 1. Purpose
 
-## Test Cases
+The purpose of this test plan is to check whether the Campus Device Monitor works correctly and handles normal, boundary and invalid inputs.
+
+## 2. Test Cases
 
 | Test | Input / Action | Expected Result | Actual Result | Status |
 |---|---|---|---|---|
-| 1 | Add computer with ID 3 | Device added successfully | Device added successfully | Pass |
-| 2 | View all devices | All saved devices displayed | Devices displayed | Pass |
-| 3 | Search for device ID 3 | Computer Lab 1 displayed | Computer Lab 1 displayed | Pass |
-| 4 | Update device ID 3 to Needs Attention | Status updated | Status updated | Pass |
-| 5 | Search for ID 99 | Device not found message | Device not found message | Pass |
-| 6 | Add printer with ID 4 and toner 10 | Printer added successfully | Printer added successfully | Pass |
-| 7 | Exit the program | Devices saved successfully | Devices saved successfully | Pass |
-| 8 | Restart the program | Previously saved devices loaded | Devices loaded successfully | Pass |
-| 9 | Display printer with toner 10 | Low toner warning displayed | Low toner warning displayed | Pass |
-| 10 | Enter duplicate device ID 3 | Duplicate ID rejected | Device ID already exists. | Pass |
-| 11 | Enter toner level 150 | Invalid toner level rejected | Toner must be between 0 and 100. | Pass |
-| 12 | Enter invalid menu choice 9 | Invalid choice message displayed | Invalid choice. Please try again. | Pass |
+| 1 | Add computer with valid details | Computer added successfully | Pending | Pending |
+| 2 | Add printer with valid details | Printer added successfully | Pending | Pending |
+| 3 | View all devices | All devices displayed | Pending | Pending |
+| 4 | Search for an existing ID | Correct device displayed | Pending | Pending |
+| 5 | Search for ID 99 | Device not found | Pending | Pending |
+| 6 | Update status to Working | Status updated | Pending | Pending |
+| 7 | Update status to Needs Attention | Status updated | Pending | Pending |
+| 8 | Enter menu option 10 | Invalid choice message | Pending | Pending |
+| 9 | Enter an invalid device ID | Validation message | Pending | Pending |
+| 10 | Enter invalid printer toner value | Invalid value rejected | Pending | Pending |
+| 11 | Restart application | Saved devices loaded | Pending | Pending |
 
-## Testing Summary
-The initial tests confirmed that devices can be added, viewed, searched and updated. The program also successfully saved device information and loaded it again after restarting.
+## 3. Testing Categories
 
-Additional tests are still required for duplicate IDs, invalid toner levels and invalid menu choices.
+### Normal Testing
+
+Tests 1, 2, 3, 4, 6 and 7 check normal operations.
+
+### Boundary Testing
+
+Test 10 should also check the minimum and maximum permitted toner values.
+
+### Invalid Input Testing
+
+Tests 5, 8, 9 and 10 check invalid inputs.
+
+### Data Persistence Testing
+
+Test 11 checks whether device data is saved and loaded correctly.
+
+## 4. Conclusion
+
+The actual results and pass/fail status will be completed after the testing process.
