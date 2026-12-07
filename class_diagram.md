@@ -1,33 +1,24 @@
-classDiagram
-    Device <|-- Computer
-    Device <|-- Printer
-    DeviceManager o-- Device
 
-    class Device {
-        -device_id
-        -name
-        -status
-        +display_info()
-    }
-
-    class Computer {
-        -processor
-        +display_info()
-    }
-
-    class Printer {
-        -toner
-        +display_info()
-        +get_toner()
-        +set_toner()
-    }
-
-    class DeviceManager {
-        -devices
-        +add_device()
-        +view_devices()
-        +search_device()
-        +update_status()
-        +save_devices()
-        +load_devices()
-    }
+                 DEVICE
+        -------------------------
+        - __device_id
+        - __name
+        - __status
+        -------------------------
+        + get_device_id()
+        + get_name()
+        + get_status()
+        + set_name()
+        + set_status()
+        + display_details()
+                  |
+          ----------------
+          |              |
+      COMPUTER         PRINTER
+    ------------     ------------
+    - __processor    - __toner
+    ------------     ------------
+    + get_processor  + get_toner()
+    + display_details()
+                     + set_toner()
+                     + display_details()

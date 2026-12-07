@@ -1,17 +1,13 @@
 
+# Parent class
 class Device:
 
-    def __init__(self, device_id, name):
-        if device_id <= 0:
-            raise ValueError("Invalid device ID")
-
-        if name.strip() == "":
-            raise ValueError("Device name cannot be empty")
-
+    def __init__(self, device_id, name, status):
         self.__device_id = device_id
         self.__name = name
-        self.__status = "Working"
+        self.__status = status
 
+    # Get device information
     def get_device_id(self):
         return self.__device_id
 
@@ -21,54 +17,53 @@ class Device:
     def get_status(self):
         return self.__status
 
+    # Update device name
+    def set_name(self, name):
+        if name.strip() != "":
+            self.__name = name
+            return True
+        return False
+
+    # Update device status
     def set_status(self, status):
-        if status == "Working" or status == "Needs Attention":
+        valid_statuses = ["Working", "Needs Attention", "Out of Service"]
+
+        if status in valid_statuses:
             self.__status = status
             return True
+
         return False
 
-    def display_info(self):
-        print("Device ID:", self.__device_id)
-        print("Name:", self.__name)
-        print("Status:", self.__status)
+    # Parent method
+    def display_details(self):
+        return (
+            f"Device ID: {self.__device_id}\n"
+            f"Name: {self.__name}\n"
+            f"Status: {self.__status}"
+        )
 
 
+# Child class
 class Computer(Device):
 
-    def __init__(self, device_id, name, processor):
-        super().__init__(device_id, name)
-
-        if processor.strip() == "":
-            raise ValueError("Processor cannot be empty")
-
+    def __init__(self, device_id, name, status, processor):
+        super().__init__(device_id, name, status)
         self.__processor = processor
 
-    def get_processor(self):
-        return self.__processor
-
-    def set_processor(self, processor):
-        if processor.strip() != "":
-            self.__processor = processor
-            return True
-        return False
-
-    def display_info(self):
-        super().display_info()
-        print("Processor:", self.__processor)
+    def display_details(self):
+        return (
+            "COMPUTER INFORMATION\n"
+            + super().display_details()
+            + f"\nProcessor: {self.__processor}"
+        )
 
 
+# Child class
 class Printer(Device):
 
-    def __init__(self, device_id, name, toner):
-        super().__init__(device_id, name)
-
-        if toner < 0 or toner > 100:
-            raise ValueError("Invalid toner level")
-
+    def __init__(self, device_id, name, status, toner):
+        super().__init__(device_id, name, status)
         self.__toner = toner
-
-    def get_toner(self):
-        return self.__toner
 
     def set_toner(self, toner):
         if 0 <= toner <= 100:
@@ -76,9 +71,18 @@ class Printer(Device):
             return True
         return False
 
-    def display_info(self):
-        super().display_info()
-        print("Toner:", self.__toner)
+    def display_details(self):
+        warning = ""
 
-        if self.__toner < 20:
-            print("Warning: Low toner!")
+        if self.__toner <= 20:
+            warning = "\nWarning: Low toner!"
+
+        return (
+            "PRINTER INFORMATION\n"
+            + super().display_details()
+            + f"\nToner: {self.__toner}%"
+            + warning
+        )
+
+    def get_toner(self):
+        return self.__toner

@@ -1,43 +1,51 @@
-# CAMPUS DEVICE MONITOR - TEST PLAN
+# Campus Device Monitor – Test Plan
 
-## 1. Purpose
+## Testing Objective
 
-The purpose of this test plan is to check whether the Campus Device Monitor works correctly and handles normal, boundary and invalid inputs.
+The purpose of testing is to check that the Campus Device Monitor works correctly and handles normal, boundary and invalid inputs.
 
-## 2. Test Cases
+## Test Cases
 
-| Test | Input / Action | Expected Result | Actual Result | Status |
-|---|---|---|---|---|
-| 1 | Add computer with valid details | Computer added successfully | Pending | Pending |
-| 2 | Add printer with valid details | Printer added successfully | Pending | Pending |
-| 3 | View all devices | All devices displayed | Pending | Pending |
-| 4 | Search for an existing ID | Correct device displayed | Pending | Pending |
-| 5 | Search for ID 99 | Device not found | Pending | Pending |
-| 6 | Update status to Working | Status updated | Pending | Pending |
-| 7 | Update status to Needs Attention | Status updated | Pending | Pending |
-| 8 | Enter menu option 10 | Invalid choice message | Pending | Pending |
-| 9 | Enter an invalid device ID | Validation message | Pending | Pending |
-| 10 | Enter invalid printer toner value | Invalid value rejected | Pending | Pending |
-| 11 | Restart application | Saved devices loaded | Pending | Pending |
+| Test | Input | Expected Result |
+|---|---|---|
+| 1 | Add Computer ID 10 | Computer added successfully |
+| 2 | Add Printer ID 11 | Printer added successfully |
+| 3 | View all devices | All saved devices displayed |
+| 4 | Search ID 3 | Correct device displayed |
+| 5 | Search ID 99 | Device not found |
+| 6 | Add duplicate ID 3 | Duplicate ID rejected |
+| 7 | Enter menu option 9 | Invalid choice message |
+| 8 | Enter toner 150 | Toner value rejected |
+| 9 | Update ID 3 to Working | Status updated successfully |
+| 10 | Enter letters instead of an ID | Invalid number message |
+| 11 | Enter toner 0 | Accepted as a valid boundary value |
+| 12 | Enter toner 100 | Accepted as a valid boundary value |
+| 13 | Enter an empty device name | Device rejected |
+| 14 | Enter invalid status | Invalid status message |
 
-## 3. Testing Categories
+## Actual Results
 
-### Normal Testing
+After running each test, record the actual result in the test record below.
 
-Tests 1, 2, 3, 4, 6 and 7 check normal operations.
+| Test | Actual Result | Pass/Fail |
+|---|---|---|
+| 1 | To be completed after testing | Pending |
+| 2 | To be completed after testing | Pending |
+| 3 | To be completed after testing | Pending |
+| 4 | To be completed after testing | Pending |
+| 5 | To be completed after testing | Pending |
+| 6 | To be completed after testing | Pending |
+| 7 | To be completed after testing | Pending |
+| 8 | To be completed after testing | Pending |
+| 9 | To be completed after testing | Pending |
+| 10 | To be completed after testing | Pending |
+| 11 | To be completed after testing | Pending |
+| 12 | To be completed after testing | Pending |
+| 13 | To be completed after testing | Pending |
+| 14 | To be completed after testing | Pending |
 
-### Boundary Testing
+## Conclusion
 
-Test 10 should also check the minimum and maximum permitted toner values.
+The tests are designed to check the main functions of the program, including adding, viewing, searching, updating and validating devices.
 
-### Invalid Input Testing
-
-Tests 5, 8, 9 and 10 check invalid inputs.
-
-### Data Persistence Testing
-
-Test 11 checks whether device data is saved and loaded correctly.
-
-## 4. Conclusion
-
-The actual results and pass/fail status will be completed after the testing process.
+The actual results must be recorded after executing each test. Any failed tests should be investigated and corrected before the final submission.

@@ -1,53 +1,57 @@
-# CAMPUS DEVICE MONITOR
+# Campus Device Monitor
 
-## 1. Project Overview
+## Project Overview
 
-Campus Device Monitor is a Python application designed to manage devices used within a campus environment.
+The Campus Device Monitor is a Python application developed to manage devices within a campus building.
 
-The application manages computers and printers. It allows users to add devices, view all devices, search for devices and update their status.
+It allows users to add, view, search and update devices such as computers and printers.
 
-## 2. Selected Project
+## Selected Option
 
-Campus Device Monitor.
+Option A – Campus Device Monitor.
 
-## 3. Programming Language
+## Programming Language
 
 Python 3.
 
-## 4. Project Structure
+## Project Structure
 
-- main.py: Runs the main application and displays the menu.
-- device.py: Contains the parent and child device classes.
-- manager.py: Handles device management operations.
-- devices.txt: Stores device information.
-- TEST_PLAN.md: Contains the testing plan.
-- class_diagram.md: Shows the class structure.
+- `main.py` – Main menu and user interaction.
+- `device.py` – Device, Computer and Printer classes.
+- `manager.py` – Device management and file handling.
+- `devices.txt` – Stores device information.
+- `TEST_PLAN.md` – Project testing documentation.
+- `class_diagram.md` – Class structure.
 
-## 5. Main Features
+## Features
 
-- Add computers and printers.
-- View registered devices.
-- Search using device ID.
+- Add new computers and printers.
+- View all registered devices.
+- Search for a device using its ID.
 - Update device status.
-- Save device information.
-- Load saved information when the program starts.
-- Handle invalid input.
+- Identify printers with low toner.
+- Save and load device information.
+- Handle invalid user input.
 
-## 6. How to Run
+## How to Run
 
 1. Install Python 3.
-2. Open Terminal.
-3. Navigate to the project folder.
+2. Open the project folder in VS Code.
+3. Open the terminal.
 4. Run:
 
-python3 main.py
+`python3 main.py`
 
-## 7. Data Storage
+5. Select an option from the menu.
 
-The application uses devices.txt to store device information.
+## Data Storage
 
-Saved information is loaded when the application starts and saved when the user exits.
+The program uses a text file called `devices.txt` to store device information.
 
-## 8. Author
+## Developer
 
-Ramdhonee Vedanand Sharma
+Student project for UFP0007 – Fundamentals of Computing and Software Development.
+
+## Data
+
+All device information used in this project is fictional.

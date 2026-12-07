@@ -1,2 +1,4 @@
 Computer,3,Computer Lab 1,Needs Attention,Intel i7
 Printer,4,Library Printer,Working,10
+Computer,5,Office Computer,Working,Intel i5
+Printer,6,Reception Printer,Needs Attention,75
